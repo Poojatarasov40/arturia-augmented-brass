@@ -75,3 +75,4 @@ User presets live in Documents\Arturia\Augmented Brass\Presets as .augbrass file
 Arturia and Augmented Brass are trademarks of Arturia. Windows is a trademark of Microsoft Corporation. This page documents release history for the Windows build and is not affiliated with or endorsed by Arturia.
 
 <!-- m:6d2a528c72 -->
+
